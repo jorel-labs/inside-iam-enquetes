@@ -2,8 +2,6 @@
 
 6 enquêtes guidées dans Keycloak : trouver qui est entré, d’où, avec quel compte, puis fermer la porte sans effacer les preuves.
 
-Version à cocher, avec chronomètre : https://jorel-labs.github.io/inside-iam/enquete/
-
 ## Voir
 
 - [Lab 0 : Préparer la salle d’enquête](00-preparer-la-salle-d-enquete.md), 10 min

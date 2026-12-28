@@ -2,7 +2,7 @@
 
 Créer un domaine Keycloak réservé aux enquêtes, avec neuf personnes et un robot.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/enquete/lab-0/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-enquetes/lab-0/)
 
 Durée : 10 min
 

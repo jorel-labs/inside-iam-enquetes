@@ -4,7 +4,7 @@
 
 Karim appelle : une connexion qui n’est pas la sienne. Quelqu’un a-t-il trouvé son mot de passe ?
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/enquete/lab-2/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-enquetes/lab-2/)
 
 Durée : 30 min. Avant : Lab 1
 

@@ -4,7 +4,7 @@
 
 Aucune alerte, aucun compte bloqué. Pourtant, quelqu’un est entré.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/enquete/lab-3/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-enquetes/lab-3/)
 
 Durée : 30 min. Avant : Lab 2
 

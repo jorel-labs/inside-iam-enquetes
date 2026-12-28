@@ -4,7 +4,7 @@
 
 Sans journal, pas d’enquête. Tu l’actives, puis tu y cherches une réponse.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/enquete/lab-1/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-enquetes/lab-1/)
 
 Durée : 20 min
 

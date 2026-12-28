@@ -4,7 +4,7 @@
 
 Un compte que personne ne connaît est là ce matin, avec des droits d’administration.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/enquete/lab-4/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-enquetes/lab-4/)
 
 Durée : 30 min. Avant : Lab 1
 
@@ -66,7 +66,7 @@ Pour revenir. Si on change le mot de passe volé, sa porte dérobée reste ouver
 
 <details><summary>Un prestataire doit-il pouvoir donner des droits d’administration ?</summary>
 
-Non. Il gère les comptes de son périmètre, et la création d’un administrateur passe par une deuxième personne. Regarde le [lab 3 de Keycloak](https://jorel-labs.github.io/inside-iam/labs/lab-3/).
+Non. Il gère les comptes de son périmètre, et la création d’un administrateur passe par une deuxième personne. Regarde le [lab 3 de Keycloak](https://jorel-labs.github.io/inside-iam-keycloak/lab-3/).
 
 </details>
 

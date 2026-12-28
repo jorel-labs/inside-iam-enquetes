@@ -4,7 +4,7 @@
 
 La clé d’un robot traîne dans un dépôt public. Quelqu’un l’a-t-il déjà utilisée ?
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/enquete/lab-5/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-enquetes/lab-5/)
 
 Durée : 30 min. Avant : Lab 1
 

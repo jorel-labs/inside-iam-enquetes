@@ -4,7 +4,7 @@
 
 Lundi, 8 h. Il s’est passé quelque chose ce week-end. La direction veut une réponse à 10 h.
 
-[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam/enquete/lab-6/)
+[Faire ce lab sur le site, avec les cases à cocher](https://jorel-labs.github.io/inside-iam-enquetes/lab-6/)
 
 Durée : 60 min
 
